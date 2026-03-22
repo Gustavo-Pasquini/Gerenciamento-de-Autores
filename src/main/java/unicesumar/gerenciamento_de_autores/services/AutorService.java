@@ -13,19 +13,19 @@ public class AutorService {
     @Autowired
     private AutorRepository autorRepository;
 
-    public AutorModel criarPedido(AutorModel pedidoModel) {
+    public AutorModel criarAutor(AutorModel pedidoModel) {
         return autorRepository.save(pedidoModel);
     }
 
-    public List<AutorModel> listarPedidos() {
+    public List<AutorModel> listarAutores() {
         return autorRepository.findAll();
     }
 
-    public AutorModel listarPedidoPorId(Long id) {
+    public AutorModel listarAutorPorId(Long id) {
         return autorRepository.findById(id).get();
     }
 
-    public void deletarPedidoPorId(Long id) {
+    public void deletarAutorPorId(Long id) {
         autorRepository.deleteById(id);
     }
 
